@@ -51,7 +51,9 @@ Not applicable
 1. Adapt the Run.bat file in the extension folder for the following parameters.
 
 	**FOLDER **- extension folder.
+
 2. Adapt the apptoapp.yml in "configuration" folder in the extension for the following parameter.
+
 	Section name: **neo4j**
 	Update neo4j configuration values. Default URL is bolt://localhost:7687 unless port is customised or this tool is being executed for a imaging deployed on remote machine.
 	
