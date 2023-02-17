@@ -25,7 +25,7 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension executes the cypher queries and geneartes the excel reports.
+This extension executes the cypher queries and generates the excel reports.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
