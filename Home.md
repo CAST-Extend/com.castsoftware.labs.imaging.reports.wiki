@@ -50,28 +50,30 @@ Not applicable
 
 1. Adapt the Run.bat file in the extension folder for the following parameters.
 
-	FOLDER - extension folder.
+	**FOLDER **- extension folder.
 2. Adapt the apptoapp.yml in "configuration" folder in the extension for the following parameter.
-	Section name: neo4j
+	Section name: **neo4j**
 	Update neo4j configuration values. Default URL is bolt://localhost:7687 unless port is customised or this tool is being executed for a imaging deployed on remote machine.
 	
-	Section name: postgres
+	Section name: **postgres**
 	This is not required at the moment.
 	
-	Section name: logging
+	Section name: **logging**
 	Update the log folder name.
 	
-	Section name: Report Details
-	Update "Report Path" value where the excel reports needs to be generated. This is the folder where output report will be generated.
-	Update "Report Template Path" value where the input excel file which contains the cypher queries to be executed.
+	Section name: **Report Details**
+	Update "**Report Path**" value where the excel reports needs to be generated. This is the folder where output report will be generated.
+	Update "**Report Template Path**" value where the input excel file which contains the cypher queries to be executed.
 	
-	Input template should contains "Tab" and "Query" columns.
+	Input template should contains "**Tab**" and "**Query**" columns.
 	"Tab" indicates the worksheet name in the generated report.
 	"Query" indicates the cypher query to be executed.
 
 You can use this tool to execute multiple cypher queries and generate single excel report with different worksheets.
 In case, different excel reports are to be generated, place the cypher quries in the different excels in the folder "Report Template Path".
 
+### Cypher Query Details:
+![folder](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.imaging.reports/main/Cypher%20query%20details.JPG)
 	
 <a name="operation"></a>
 # Operation instructions
@@ -93,7 +95,7 @@ Not applicable.
 <a name="expect"></a>
 # What results can you expect?
 
-Excel report will be generated in "Report Path" folder.
+Excel report will be generated in "**Report Path**" folder.
 
 ## List of custom objects
 None
@@ -102,11 +104,11 @@ None
 None
 
 <a name="graphical"></a>
-## Sample graphical view in Enlighten
-![zOS_control_to_cobol](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.ctl.link/master/LinkFromCTLPgmToCobolProgram.JPG)
+## Sample graphical view
+![Report](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.imaging.reports/main/Output%20report%20template.jpg)
 
-### NDM flows:
-![NDMFlow1](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.ctl.link/master/NDM_Flow3.JPG)
+### Report folder:
+![folder](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.imaging.reports/main/report_folder.JPG)
 
 <a name="rules"></a>
 ## List of quality rules
