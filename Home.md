@@ -85,7 +85,7 @@ Not applicable
 You can use this tool to execute multiple cypher queries and generate single excel report with different worksheets.
 In case, different excel reports are to be generated, place the cypher quries in the different excels in the folder "Report Template Path".
 
-### Cypher Query Details:
+### Sample Cypher Query Details:
 ![folder](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.imaging.reports/main/Cypher%20query%20details.JPG)
 	
 <a name="operation"></a>
