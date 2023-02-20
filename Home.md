@@ -26,6 +26,8 @@ The extension is published under GNU LGPL v3 open source license
 <a name="introduction"></a>
 # Introduction 
 This extension executes the cypher queries and generates the excel reports.
+Use this extension as an batch interface to execute bulk cypher queries at once.
+Cypher queries can be for Data extraction from Neo4j Database or updating neo4j database.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
@@ -33,7 +35,10 @@ Do not install the extension. Instead, adapt the Run.bat file and execute it fro
 
 Use Cases of Extension:
 - 
-Generate the user friendly excel report for the imaging cypher queries.
+Instead of executing the cypher queries in neo4j web GUI, use this extension for executing in queries bulk.
+Cypher queries can be for extracting data or updating neo4j database.
+
+Using this extension, Generate the user friendly excel reports for the imaging cypher queries in bulk or execute set of update queries.
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
@@ -66,6 +71,10 @@ Not applicable
 	Section name: **Report Details**
 	Update "**Report Path**" value where the excel reports needs to be generated. This is the folder where output report will be generated.
 	Update "**Report Template Path**" value where the input excel file which contains the cypher queries to be executed.
+
+	Section name: **Data Load**
+	Update "**CSV Path**" value where the CSV files needs to be uploaded into imaging. Files from this folder will be copied to neo4j data import folder.
+	Update "**Imaging Program Data Folder**" - this refers to Program data Imaging folder.
 	
 	Input template should contains "**Tab**" and "**Query**" columns.
 	"Tab" indicates the worksheet name in the generated report.
