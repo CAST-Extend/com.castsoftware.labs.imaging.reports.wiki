@@ -35,10 +35,12 @@ Do not install the extension. Instead, adapt the Run.bat file and execute it fro
 
 Use Cases of Extension:
 - 
-Instead of executing the cypher queries in neo4j web GUI, use this extension for executing in queries bulk.
-Cypher queries can be for extracting data or updating neo4j database.
+Instead of executing the cypher queries in neo4j web GUI, use this extension for executing cypher queries in bulk.
+Cypher queries can be for extracting data or modifying neo4j database.
 
 Using this extension, Generate the user friendly excel reports for the imaging cypher queries in bulk or execute set of update queries.
+You have to create an file with .xlsx file extension and specify the cypher query in the file.
+Extension will then process the query. If query is data extraction, an output file with .xlsx will be generated.
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
