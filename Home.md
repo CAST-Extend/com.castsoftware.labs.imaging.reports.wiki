@@ -116,7 +116,7 @@ None
 
 <a name="graphical"></a>
 ## Sample graphical view
-![Report](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.imaging.reports/main/Output%20report%20template.jpg)
+![Report](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.imaging.reports/main/Output%20report%20template1.jpg)
 
 ### Report folder:
 ![folder](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.imaging.reports/main/report_folder.JPG)
